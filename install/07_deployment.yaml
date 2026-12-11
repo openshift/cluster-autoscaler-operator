@@ -65,7 +65,7 @@ spec:
         resources:
           requests:
             cpu: 20m
-            memory: 50Mi
+            memory: 80Mi
         volumeMounts:
         - name: cert
           mountPath: /etc/cluster-autoscaler-operator/tls
